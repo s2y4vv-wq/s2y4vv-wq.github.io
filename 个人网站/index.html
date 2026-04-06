@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple伟 - AICG剪辑师</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="navbar-brand">SIMPLE WEI</a>
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="nav-link active">HOME</a></li>
+                    <li><a href="#works" class="nav-link">WORKS</a></li>
+                    <li><a href="#about" class="nav-link">MY</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页标题区 -->
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">SIMPLE WEI</h1>
+            <p class="hero-subtitle">AICG剪辑师，动画制作</p>
+            <p class="hero-description">掀翻大脑里每一个创作艺术细胞</p>
+        </div>
+    </header>
+
+    <!-- 作品集网格 -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">WORKS</h2>
+            <div class="works-grid">
+                <!-- 作品卡片 1 -->
+                <div class="work-card" data-work-id="1">
+                    <div class="work-card-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20minimalist%20abstract%20animation%20frame%20with%20geometric%20shapes%20in%20black%20and%20white%20with%20blue%20accent&image_size=square_hd" alt="作品1">
+                    </div>
+                    <div class="work-card-content">
+                        <h3 class="work-card-title">几何动画系列</h3>
+                        <p class="work-card-category">动画制作</p>
+                    </div>
+                </div>
+
+                <!-- 作品卡片 2 -->
+                <div class="work-card" data-work-id="2">
+                    <div class="work-card-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20minimalist%20AICG%20clip%20showing%20dynamic%20movement%20with%20geometric%20patterns&image_size=square_hd" alt="作品2">
+                    </div>
+                    <div class="work-card-content">
+                        <h3 class="work-card-title">AICG剪辑实验</h3>
+                        <p class="work-card-category">AICG剪辑</p>
+                    </div>
+                </div>
+
+                <!-- 作品卡片 3 -->
+                <div class="work-card" data-work-id="3">
+                    <div class="work-card-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20minimalist%20motion%20graphics%20with%20clean%20lines%20and%20blue%20accent&image_size=square_hd" alt="作品3">
+                    </div>
+                    <div class="work-card-content">
+                        <h3 class="work-card-title">动感图形设计</h3>
+                        <p class="work-card-category">motion graphics</p>
+                    </div>
+                </div>
+
+                <!-- 作品卡片 4 -->
+                <div class="work-card" data-work-id="4">
+                    <div class="work-card-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20minimalist%203D%20animation%20scene%20with%20geometric%20forms%20in%20black%20white%20and%20blue&image_size=square_hd" alt="作品4">
+                    </div>
+                    <div class="work-card-content">
+                        <h3 class="work-card-title">3D几何空间</h3>
+                        <p class="work-card-category">3D动画</p>
+                    </div>
+                </div>
+
+                <!-- 视频上传卡片 -->
+                <div class="work-card upload-card">
+                    <div class="upload-card-content">
+                        <input type="file" id="video-upload" accept="video/*" style="display: none;">
+                        <button id="upload-btn" class="upload-btn">
+                            <span class="upload-icon">+</span>
+                            <h3 class="upload-title">上传视频作品</h3>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">MY</h2>
+            <div class="about-content">
+                <p class="about-description">我是Simple伟，一名专注于AICG剪辑和动画制作的创作者。我相信通过极简的设计语言和创新的技术手段，可以创造出令人惊艳的视觉体验。我的作品追求功能与美学的完美结合。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部联系方式 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-contact">WeChat：vv8888vv3</p>
+                <p class="footer-contact">Phone number：18807335431</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 作品详情页模态框 -->
+    <div id="work-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
